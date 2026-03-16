@@ -43,7 +43,3 @@ The given code has been written on VSCode , Windows 64-bit , Intel i7 10th gen p
 
 
 The same have also been frozen to a requirements.txt file and can be easily installed from there . Also it is recommended to use a virtual environment to avoid conflicts. This project was developed in a `venv` generated virtual environment .
-
-#
-
-Made By [Ansh Sarkar](https://www.linkedin.com/in/ansh-sarkar/) a.k.a SeraphimCoder.
